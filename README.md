@@ -1,5 +1,7 @@
 # AI vs. Human-Generated Image Classification
 
+![App Screenshot](Screenshot%202026-05-24%20124109.png)
+
 Built a Variational Autoencoder-based classifier achieving **78% accuracy** on diverse image datasets, with **12% performance improvement** over baseline.
 
 ## Overview
